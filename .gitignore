@@ -22,4 +22,4 @@ assets/tts/
 assets/screenshots/
 
 # Secrets
-config/settings.py
+.env
