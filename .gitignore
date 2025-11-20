@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+env/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Temp audio/images
+*.mp3
+assets/tts/
+assets/screenshots/
+
+# Secrets
+config/settings.py

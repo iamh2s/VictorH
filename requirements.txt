@@ -1,0 +1,10 @@
+openai
+python-dotenv
+speechrecognition
+pyaudio         # or pipwin install pyaudio on Windows
+gTTS
+python-vlc
+pygame          # optional (not used by default)
+pillow
+psutil
+pyttsx3
